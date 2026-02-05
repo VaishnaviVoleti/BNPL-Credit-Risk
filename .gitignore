@@ -1,0 +1,17 @@
+# Ignore the virtual environment folder
+venv/
+env/
+
+# Ignore compiled python files (junk)
+__pycache__/
+*.pyc
+
+# Ignore environment variables (passwords/secrets)
+.env
+
+# Ignore large datasets (GitHub has a 100MB limit)
+data/*.csv
+data/*.xlsx
+
+# Ignore the database file (Simulate that the DB is local only)
+database/*.db
